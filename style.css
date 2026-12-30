@@ -2829,6 +2829,23 @@ footer {
   border-color: var(--accent);
 }
 
+.os-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.os-logo {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  object-fit: cover;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
 /* ── 16. CERTIFICATES ──────────────────────────────────────────────────── */
 .cert-grid {
   display: grid;
