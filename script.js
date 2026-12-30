@@ -152,12 +152,19 @@ document.addEventListener('keydown', function (e) {
 
 /* ── 6. TYPOGRAPHY REVEAL ───────────────────────────────── */
 (function() {
-  window.addEventListener('load', function() {
+  function revealMasks() {
     var masks = document.querySelectorAll('.mask-reveal');
     masks.forEach(function(el) {
       el.classList.add('visible');
     });
-  });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() {
+      requestAnimationFrame(revealMasks);
+    });
+  } else {
+    requestAnimationFrame(revealMasks);
+  }
 })();
 
 
