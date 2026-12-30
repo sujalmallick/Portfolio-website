@@ -13,11 +13,12 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@300;400;500;600&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@300;400;500;600&display=swap"></noscript>
   <link rel="stylesheet" href="style.css?v=49">
   <link rel="stylesheet" href="mediaqueries.css?v=35">
   <link rel="stylesheet" href="wasteland.css?v=9">
-  <link rel="icon" type="image/png" href="./assets/favicon.png?v=6">
+  <link rel="icon" type="image/webp" href="./assets/favicon.webp?v=7">
 </head>
 <body>
 
@@ -71,9 +72,9 @@
     <div class="hero-black-hole-wrap" id="hero-black-hole-wrap" aria-hidden="true">
       <div class="hero-black-hole-container">
         <div class="hero-black-hole-flare-flow">
-          <img src="./assets/sprites/pixel-black-hole.png" alt="" class="hero-black-hole-sprite" width="1262" height="528" draggable="false">
+          <img src="./assets/sprites/pixel-black-hole.webp" alt="" class="hero-black-hole-sprite" width="1262" height="528" decoding="async" draggable="false">
           <!-- Fluid Internal Plasma Turbulence Layer (Screened overlay of the tail) -->
-          <img src="./assets/sprites/pixel-black-hole.png" alt="" class="bh-plasma-turbulence" width="1262" height="528" draggable="false">
+          <img src="./assets/sprites/pixel-black-hole.webp" alt="" class="bh-plasma-turbulence" width="1262" height="528" decoding="async" draggable="false">
           
           <!-- Coronal Flare Embers Lifting Off the Tail -->
           <div class="bh-flare-embers-wrap" aria-hidden="true">
@@ -100,7 +101,7 @@
           <!-- NASA Voyager 1 Spacecraft (Historical 16-bit Pixel Art) floating beside Contact Info -->
           <div class="hero-pixel-satellite hero-pixel-voyager" id="hero-pixel-satellite" aria-label="NASA Voyager 1 spacecraft" aria-hidden="true">
             <div class="hero-satellite-drift-wrap">
-              <img src="./assets/sprites/voyager-1-isolated.png" alt="NASA Voyager 1" class="hero-satellite-img hero-voyager-img" width="1205" height="641" draggable="false">
+              <img src="./assets/sprites/voyager-1-isolated.webp" alt="NASA Voyager 1" class="hero-satellite-img hero-voyager-img" width="1205" height="641" decoding="async" draggable="false">
             </div>
           </div>
         </div>
@@ -117,7 +118,7 @@
         </div>
       </div>
       <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="Sujal Mallick" class="profile-photo" width="490" height="490" fetchpriority="high">
+        <img src="./assets/profile-pic.webp" alt="Sujal Mallick" class="profile-photo" width="490" height="490" fetchpriority="high" decoding="async">
       </div>
     </div>
   </section>
@@ -164,7 +165,7 @@
     <div class="space-nebula-wrap" id="space-nebula-wrap" aria-hidden="true">
       <div class="space-nebula-backdrop-glow"></div>
       <div class="space-nebula-drift" id="space-nebula-drift">
-        <img src="./assets/sprites/deep-space-nebula-cloud.png" alt="" class="space-nebula-img" id="space-nebula-img" width="1376" height="768" loading="lazy">
+        <img src="./assets/sprites/deep-space-nebula-cloud.webp" alt="" class="space-nebula-img" id="space-nebula-img" width="1376" height="768" loading="lazy" decoding="async">
       </div>
     </div>
     </div>
@@ -279,7 +280,7 @@
     <!-- Distant Small Pixel Ringed Planet (Far away celestial background in Experience) -->
     <div class="projects-pixel-planet" id="projects-pixel-planet" aria-hidden="true">
       <div class="projects-planet-drift-wrap" id="projects-planet-drift-wrap">
-        <img src="./assets/pixel-ringed-planet.png" alt="" class="projects-planet-img" width="76" height="62" draggable="false">
+        <img src="./assets/pixel-ringed-planet.png" alt="" class="projects-planet-img" width="76" height="62" loading="lazy" decoding="async" draggable="false">
       </div>
     </div>
     <div class="section-header reveal">
@@ -329,14 +330,14 @@
     <!-- Lost Astronaut Helmet Deep-Space Background Relic in Projects -->
     <div class="pixel-space-helmet-drift-wrap" id="space-helmet-wrap" aria-hidden="true">
       <div class="pixel-space-helmet-tumble-wrap">
-        <img src="./assets/pixel-space-helmet.png" alt="" class="pixel-space-helmet-img" width="42" height="45" draggable="false">
+        <img src="./assets/pixel-space-helmet.webp" alt="" class="pixel-space-helmet-img" width="42" height="45" loading="lazy" decoding="async" draggable="false">
       </div>
     </div>
 
     <!-- Tiny Space Probe Deep-Space Asset -->
     <div class="tiny-space-probe-drift-wrap" id="tiny-probe-wrap" aria-hidden="true">
       <div class="tiny-space-probe-inner">
-        <img src="./assets/tiny-space-probe.png" alt="" class="tiny-space-probe-img" width="46" height="34" draggable="false">
+        <img src="./assets/tiny-space-probe.webp" alt="" class="tiny-space-probe-img" width="46" height="34" loading="lazy" decoding="async" draggable="false">
         <span class="probe-antenna-beacon" aria-hidden="true"></span>
       </div>
     </div>
@@ -344,7 +345,7 @@
     <!-- Distant Abandoned Orbital Research Station Landmark -->
     <div class="projects-orbital-station" id="projects-orbital-station" aria-hidden="true">
       <div class="orbital-station-drift-wrap">
-        <img src="./assets/sprites/abandoned-orbital-station.png" alt="" class="orbital-station-img" width="899" height="696" draggable="false">
+        <img src="./assets/sprites/abandoned-orbital-station.webp" alt="" class="orbital-station-img" width="899" height="696" loading="lazy" decoding="async" draggable="false">
       </div>
     </div>
 
@@ -895,7 +896,7 @@
     <!-- Powered Pixel Starfighter Deep-Space Asset Near "High-intensity sprints" Title -->
     <div class="pixel-starfighter-flight-wrap" id="hackathons-starfighter" aria-hidden="true">
       <div class="pixel-starfighter-bank-wrap">
-        <img src="./assets/pixel-starfighter.png" alt="" class="pixel-starfighter-img" width="160" height="92" draggable="false">
+        <img src="./assets/pixel-starfighter.webp" alt="" class="pixel-starfighter-img" width="160" height="92" loading="lazy" decoding="async" draggable="false">
         <div class="starfighter-thruster plume-upper" aria-hidden="true"></div>
         <div class="starfighter-thruster plume-lower" aria-hidden="true"></div>
       </div>
@@ -1060,7 +1061,7 @@
     <div class="contacts-moon-wrap" id="contacts-moon-wrap">
       <button type="button" class="contacts-moon-btn" id="contacts-moon-btn" aria-haspopup="dialog" aria-controls="lunar-codex-dialog" aria-label="Open Space Odyssey and Element Lore Codex" title="Click moon to open Codex">
         <span class="moon-scanner-reticle" aria-hidden="true"></span>
-        <img src="./assets/pixel-moon.png" alt="Ancient Pixel Moon" class="contacts-pixel-moon" width="180" height="180">
+        <img src="./assets/pixel-moon.webp" alt="Ancient Pixel Moon" class="contacts-pixel-moon" width="180" height="180" loading="lazy" decoding="async">
       </button>
     </div>
 
@@ -1125,14 +1126,14 @@
         <!-- Layer 1b: Distant Orbital Satellite Above Wasteland Horizon (Far Left High Sky) -->
         <div class="prop-wasteland-satellite" id="prop-wasteland-satellite" aria-hidden="true">
           <div class="wasteland-satellite-drift">
-            <img src="./assets/pixel-satellite.png" alt="" class="wasteland-satellite-img" width="28" height="28" draggable="false">
+            <img src="./assets/pixel-satellite.webp" alt="" class="wasteland-satellite-img" width="28" height="28" loading="lazy" decoding="async" draggable="false">
           </div>
         </div>
 
         <!-- Layer 1c: Cyberpunk Hovercar (Ambient Floating Vehicle) -->
         <div class="prop-wasteland-hovercar" id="prop-wasteland-hovercar" role="button" tabindex="0" aria-label="Cyberpunk Hovercar: Ambient floating vehicle (Click for thruster boost)">
           <div class="wasteland-hovercar-physics">
-            <img src="./assets/sprites/cyberpunk-hovercar-sprite.png" alt="" class="hovercar-sprite-img" width="70" height="34" draggable="false">
+            <img src="./assets/sprites/cyberpunk-hovercar-sprite.webp" alt="" class="hovercar-sprite-img" width="70" height="34" loading="lazy" decoding="async" draggable="false">
             <div class="hovercar-plasma-flare" aria-hidden="true"></div>
           </div>
         </div>
@@ -1145,14 +1146,14 @@
             <span class="hud-status">&#937;N CORE ACTIVE</span>
             <span class="hud-hint">CLICK TO PULSE</span>
           </div>
-          <img src="./assets/wasteland/citadel-tower.png?v=47" alt="" class="tower-sprite-img" width="120" height="195">
+          <img src="./assets/wasteland/citadel-tower.webp?v=48" alt="" class="tower-sprite-img" width="120" height="195" loading="lazy" decoding="async">
           <div class="tower-ground-shadow" aria-hidden="true"></div>
         </div>
 
         <!-- Layer 2b: Industrial Launch & Navigation Beacon (Ground Landmark) -->
         <div class="prop-wasteland-beacon" id="prop-wasteland-beacon" aria-hidden="true">
           <div class="beacon-sprite-wrap">
-            <img src="./assets/sprites/industrial-navigation-beacon.png" alt="" class="beacon-sprite-img" width="425" height="1344" draggable="false">
+            <img src="./assets/sprites/industrial-navigation-beacon.webp" alt="" class="beacon-sprite-img" width="425" height="1344" loading="lazy" decoding="async" draggable="false">
             <!-- Concentrated Warning Red Beacon Pulse Overlay -->
             <span class="beacon-red-lamp" aria-hidden="true"></span>
             <!-- Subtle Status Indicator LED Flicker -->
@@ -1180,7 +1181,7 @@
             <span class="hud-status">SMELTER RUNNING</span>
             <span class="hud-hint">CLICK TO VENT</span>
           </div>
-          <img src="./assets/wasteland/factory-left.png" alt="" class="tower-sprite-img" width="125" height="178">
+          <img src="./assets/wasteland/factory-left.webp" alt="" class="tower-sprite-img" width="125" height="178" loading="lazy" decoding="async">
           <div class="tower-ground-shadow" aria-hidden="true"></div>
         </div>
 
@@ -1199,7 +1200,7 @@
           </div>
           <!-- Volumetric Under-Canopy Depth Occlusion & Worklight Layer -->
           <div class="refinery-bay-backdrop" aria-hidden="true"></div>
-          <img src="./assets/wasteland/refinery-right.png?v=46" alt="" class="tower-sprite-img" width="205" height="152">
+          <img src="./assets/wasteland/refinery-right.webp?v=47" alt="" class="tower-sprite-img" width="205" height="152" loading="lazy" decoding="async">
           <!-- Active Warning Beacons -->
           <span class="refinery-beacon beacon-antenna" aria-hidden="true"></span>
           <span class="refinery-beacon beacon-rail" aria-hidden="true"></span>
@@ -1212,7 +1213,7 @@
 
         <!-- Layer 7b: Abandoned Droid Head on Wasteland Sand Bed (Interactive Optic Sensor) -->
         <div class="prop-droid-head" id="prop-droid-head" role="button" tabindex="0" aria-label="Abandoned droid head with interactive optic sensor">
-          <img src="./assets/abandoned-droid-head.png" alt="" class="droid-head-img" width="33" height="41">
+          <img src="./assets/abandoned-droid-head.webp" alt="" class="droid-head-img" width="33" height="41" loading="lazy" decoding="async">
           <span class="droid-head-eye" aria-hidden="true"></span>
         </div>
 
@@ -1316,7 +1317,7 @@
           <article class="codex-card" tabindex="0" aria-label="Ground Patrol Scout Robot">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/pixel-service-droid.png" alt="Ground Patrol Scout Robot" loading="lazy">
+                <img src="./assets/pixel-service-droid.webp" alt="Ground Patrol Scout Robot" loading="lazy" decoding="async">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1338,7 +1339,7 @@
           <article class="codex-card" tabindex="0" aria-label="Central Citadel Monolith Tower">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/wasteland/citadel-tower.png" alt="Central Citadel Monolith Tower" loading="lazy">
+                <img src="./assets/wasteland/citadel-tower.webp" alt="Central Citadel Monolith Tower" loading="lazy" decoding="async">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1360,7 +1361,7 @@
           <article class="codex-card" tabindex="0" aria-label="Left Industrial Factory &amp; Smelter">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/wasteland/factory-left.png" alt="Left Industrial Factory and Smelter" loading="lazy">
+                <img src="./assets/wasteland/factory-left.webp" alt="Left Industrial Factory and Smelter" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1382,7 +1383,7 @@
           <article class="codex-card" tabindex="0" aria-label="Right Cargo Refinery Platform">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/wasteland/refinery-right.png" alt="Right Cargo Refinery Platform" loading="lazy">
+                <img src="./assets/wasteland/refinery-right.webp" alt="Right Cargo Refinery Platform" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1404,7 +1405,7 @@
           <article class="codex-card" tabindex="0" aria-label="Industrial Navigation Beacon">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/sprites/industrial-navigation-beacon.png" alt="Industrial Navigation Beacon" loading="lazy">
+                <img src="./assets/sprites/industrial-navigation-beacon.webp" alt="Industrial Navigation Beacon" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1426,7 +1427,7 @@
           <article class="codex-card" tabindex="0" aria-label="Abandoned Droid Head">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/abandoned-droid-head.png" alt="Abandoned Droid Head" loading="lazy">
+                <img src="./assets/abandoned-droid-head.webp" alt="Abandoned Droid Head" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1492,7 +1493,7 @@
           <article class="codex-card" tabindex="0" aria-label="Cyberpunk Hovercar">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/sprites/cyberpunk-hovercar-sprite.png" alt="Cyberpunk Hovercar" loading="lazy">
+                <img src="./assets/sprites/cyberpunk-hovercar-sprite.webp" alt="Cyberpunk Hovercar" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1514,7 +1515,7 @@
           <article class="codex-card" tabindex="0" aria-label="High-Orbit Surveillance Satellite">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/pixel-satellite.png" alt="High-Orbit Surveillance Satellite" loading="lazy">
+                <img src="./assets/pixel-satellite.webp" alt="High-Orbit Surveillance Satellite" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1552,7 +1553,7 @@
           <article class="codex-card" tabindex="0" aria-label="The Ancient Lunar Rock">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/pixel-moon.png" alt="The Ancient Lunar Rock" loading="lazy">
+                <img src="./assets/pixel-moon.webp" alt="The Ancient Lunar Rock" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1634,7 +1635,7 @@
           <article class="codex-card" tabindex="0" aria-label="Deep-Space Pixel Starfighter">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/pixel-starfighter.png" alt="Deep-Space Pixel Starfighter" loading="lazy">
+                <img src="./assets/pixel-starfighter.webp" alt="Deep-Space Pixel Starfighter" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1694,7 +1695,7 @@
           <article class="codex-card" tabindex="0" aria-label="Abandoned Orbital Research Station">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/sprites/abandoned-orbital-station.png" alt="Abandoned Orbital Research Station" loading="lazy">
+                <img src="./assets/sprites/abandoned-orbital-station.webp" alt="Abandoned Orbital Research Station" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1738,7 +1739,7 @@
           <article class="codex-card" tabindex="0" aria-label="Lost Astronaut Helmet">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/pixel-space-helmet.png" alt="Lost Astronaut Helmet" loading="lazy">
+                <img src="./assets/pixel-space-helmet.webp" alt="Lost Astronaut Helmet" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1760,7 +1761,7 @@
           <article class="codex-card" tabindex="0" aria-label="Tiny Recon Probe">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/tiny-space-probe.png" alt="Tiny Recon Probe" loading="lazy">
+                <img src="./assets/tiny-space-probe.webp" alt="Tiny Recon Probe" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1864,7 +1865,7 @@
           <article class="codex-card" tabindex="0" aria-label="Volumetric Cosmic Emission Nebula">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/sprites/deep-space-nebula-cloud.png" alt="Volumetric Cosmic Emission Nebula" loading="lazy">
+                <img src="./assets/sprites/deep-space-nebula-cloud.webp" alt="Volumetric Cosmic Emission Nebula" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1902,7 +1903,7 @@
           <article class="codex-card" tabindex="0" aria-label="The Gravitational Black Hole">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/sprites/pixel-black-hole.png" alt="The Gravitational Black Hole" loading="lazy">
+                <img src="./assets/sprites/pixel-black-hole.webp" alt="The Gravitational Black Hole" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1924,7 +1925,7 @@
           <article class="codex-card" tabindex="0" aria-label="Historical NASA Voyager 1 Probe">
             <div class="codex-card-main">
               <div class="codex-card-thumb">
-                <img src="./assets/sprites/voyager-1-isolated.png" alt="Historical NASA Voyager 1 Probe" loading="lazy">
+                <img src="./assets/sprites/voyager-1-isolated.webp" alt="Historical NASA Voyager 1 Probe" loading="lazy">
               </div>
               <div class="codex-card-info">
                 <div class="codex-card-head">
@@ -1996,6 +1997,6 @@
   <!-- Retro Chunky Pixel-Art Asteroid Field -->
   <div id="asteroid-field" class="asteroid-field" aria-hidden="true"></div>
 
-  <script src="script.js?v=57"></script>
+  <script src="script.js?v=58" defer></script>
 </body>
 </html>
