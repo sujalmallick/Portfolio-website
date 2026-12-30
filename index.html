@@ -29,6 +29,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#open-source">Open Source</a></li>
         <li><a href="#hackathons">Hackathons</a></li>
         <li><a href="#certificates">Certificates</a></li>
         <li><a href="#contacts">Contact</a></li>
@@ -50,6 +51,7 @@
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#open-source" onclick="toggleMenu()">Open Source</a></li>
           <li><a href="#hackathons" onclick="toggleMenu()">Hackathons</a></li>
           <li><a href="#certificates" onclick="toggleMenu()">Certificates</a></li>
           <li><a href="#contacts" onclick="toggleMenu()">Contact</a></li>
@@ -459,26 +461,26 @@
     <!-- Projects Grid (02–06 + More Explorations) -->
     <div class="project-grid">
 
-      <!-- 02 — Collision Detection System -->
-      <article class="project-entry reveal" aria-label="Collision Detection System" data-preview="2">
+      <!-- 02 — PQC Migration Skill -->
+      <article class="project-entry reveal" aria-label="pqc-migration-skill">
         <div class="project-entry-header">
           <span class="project-index" aria-hidden="true">02</span>
           <div class="project-entry-meta">
-            <h3 class="project-title">Collision Detection System</h3>
-            <span class="project-badge">Team Project (4 members) &middot; Fullstack &amp; AWS</span>
+            <h3 class="project-title">pqc-migration-skill</h3>
+            <span class="project-badge">Agent Skill &middot; PyPI v1.0.1 &middot; 47&#9733; / 47 Forks</span>
           </div>
-          <a href="https://github.com/sujalmallick/Collison_detecion_fullstack_deployed" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Collision Detection System on GitHub">
+          <a href="https://github.com/sujalmallick/pqc-migration-skill" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="pqc-migration-skill on GitHub">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M7 17L17 7"/>
               <polyline points="7 7 17 7 17 17"/>
             </svg>
           </a>
         </div>
-        <p class="project-description">Cloud-deployed AI accident-detection platform. Real-time video ingestion with YOLO vehicle detection and a secondary CNN collision classifier &mdash; served via a Dockerized FastAPI backend on AWS EC2, with a React / TypeScript frontend distributed through AWS S3 and CloudFront CDN.</p>
+        <p class="project-description">Post-quantum cryptography audit &amp; migration Agent Skill published on PyPI (<code>v1.0.1</code>). Scans codebases for RSA, ECDSA, ECDH, DH, and Ed25519, probes live TLS 1.3 <code>X25519MLKEM768</code> key exchange, and generates prioritized NIST ML-KEM / ML-DSA migration plans with CBOM support and hardened secret redaction.</p>
         <div class="architecture-callout">
-          <button type="button" class="pipeline-dropdown-btn" aria-expanded="false" aria-controls="pipeline-flow-2">
+          <button type="button" class="pipeline-dropdown-btn" aria-expanded="false" aria-controls="pipeline-flow-pqc">
             <span class="pipeline-btn-left">
-              <span class="pipeline-btn-title">Inference &amp; Cloud Pipeline</span>
+              <span class="pipeline-btn-title">Audit &amp; Migration Pipeline</span>
             </span>
             <span class="pipeline-btn-toggle">
               <span class="pipeline-toggle-text">View</span>
@@ -487,37 +489,101 @@
               </svg>
             </span>
           </button>
-          <div class="pipeline-collapse-content" id="pipeline-flow-2">
-            <span class="arch-label">Inference &amp; Cloud Pipeline</span>
+          <div class="pipeline-collapse-content" id="pipeline-flow-pqc">
+            <span class="arch-label">Audit &amp; Migration Pipeline</span>
             <div class="arch-flow">
-              <span class="arch-node">video_stream</span>
+              <span class="arch-node">scan_repo</span>
               <span class="arch-arrow" aria-hidden="true">&#x2192;</span>
-              <span class="arch-node">yolo_detector</span>
+              <span class="arch-node">check_tls</span>
               <span class="arch-arrow" aria-hidden="true">&#x2192;</span>
-              <span class="arch-node">cnn_classifier</span>
+              <span class="arch-node">cbom_triage</span>
               <span class="arch-arrow" aria-hidden="true">&#x2192;</span>
-              <span class="arch-node">fastapi_ec2</span>
-              <span class="arch-arrow" aria-hidden="true">&#x2192;</span>
-              <span class="arch-node">s3_cloudfront</span>
+              <span class="arch-node">migration_plan</span>
             </div>
-            <span class="arch-sub">Real-time inference &middot; Dockerized FastAPI on AWS EC2 &middot; S3 &amp; CloudFront edge delivery</span>
+            <span class="arch-sub">Python &middot; Stdlib scanner &middot; Redacted reports &middot; TLS 1.3 hybrid probe &middot; NIST ML-KEM / ML-DSA</span>
           </div>
         </div>
         <div class="project-stack">
-          <span class="stack-item">React / Vite</span>
+          <span class="stack-item">Python</span>
           <span class="stack-sep" aria-hidden="true">&middot;</span>
-          <span class="stack-item">FastAPI / Docker</span>
+          <span class="stack-item">PyPI</span>
           <span class="stack-sep" aria-hidden="true">&middot;</span>
-          <span class="stack-item">YOLO / CNN</span>
+          <span class="stack-item">NIST PQC</span>
           <span class="stack-sep" aria-hidden="true">&middot;</span>
-          <span class="stack-item">AWS EC2 / S3 / CloudFront</span>
+          <span class="stack-item">TLS 1.3</span>
+          <span class="stack-sep" aria-hidden="true">&middot;</span>
+          <span class="stack-item">Agent Skills</span>
         </div>
       </article>
 
-      <!-- 03 — Swarm-CUDA -->
-      <article class="project-entry reveal" aria-label="Swarm-CUDA" data-preview="3">
+      <!-- 03 — checkModels -->
+      <article class="project-entry reveal" aria-label="checkModels">
         <div class="project-entry-header">
           <span class="project-index" aria-hidden="true">03</span>
+          <div class="project-entry-meta">
+            <h3 class="project-title">checkModels</h3>
+            <span class="project-badge">Full-Stack Web App &middot; Live on Vercel</span>
+          </div>
+          <div class="project-links-group">
+            <a href="https://checkmodels.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="checkModels Live Website" title="Live Site: checkmodels.vercel.app">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </a>
+            <a href="https://github.com/sujalmallick/checkModels" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="checkModels on GitHub" title="GitHub Repository">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7"/>
+                <polyline points="7 7 17 7 17 17"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <p class="project-description">Fast, minimal AI model directory comparing frontier pricing, context windows, and verified benchmarks with interactive 3D Orbit and D3 Explore views plus instant Analytics tab switching. Live at <a href="https://checkmodels.vercel.app" target="_blank" rel="noopener noreferrer" class="company-link">checkmodels.vercel.app &nearr;</a></p>
+        <div class="architecture-callout">
+          <button type="button" class="pipeline-dropdown-btn" aria-expanded="false" aria-controls="pipeline-flow-checkmodels">
+            <span class="pipeline-btn-left">
+              <span class="pipeline-btn-title">Model Sync &amp; Visualization</span>
+            </span>
+            <span class="pipeline-btn-toggle">
+              <span class="pipeline-toggle-text">View</span>
+              <svg class="pipeline-toggle-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </span>
+          </button>
+          <div class="pipeline-collapse-content" id="pipeline-flow-checkmodels">
+            <span class="arch-label">Model Sync &amp; Visualization</span>
+            <div class="arch-flow">
+              <span class="arch-node">benchmark_sync</span>
+              <span class="arch-arrow" aria-hidden="true">&#x2192;</span>
+              <span class="arch-node">neon_postgres</span>
+              <span class="arch-arrow" aria-hidden="true">&#x2192;</span>
+              <span class="arch-node">d3_explore</span>
+              <span class="arch-arrow" aria-hidden="true">&#x2192;</span>
+              <span class="arch-node">3d_orbit</span>
+            </div>
+            <span class="arch-sub">Next.js &middot; TypeScript &middot; Neon PostgreSQL &middot; D3.js &middot; Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span class="stack-item">TypeScript</span>
+          <span class="stack-sep" aria-hidden="true">&middot;</span>
+          <span class="stack-item">Next.js</span>
+          <span class="stack-sep" aria-hidden="true">&middot;</span>
+          <span class="stack-item">PostgreSQL</span>
+          <span class="stack-sep" aria-hidden="true">&middot;</span>
+          <span class="stack-item">D3.js</span>
+          <span class="stack-sep" aria-hidden="true">&middot;</span>
+          <span class="stack-item">Tailwind</span>
+        </div>
+      </article>
+
+      <!-- 04 — Swarm-CUDA -->
+      <article class="project-entry reveal" aria-label="Swarm-CUDA" data-preview="3">
+        <div class="project-entry-header">
+          <span class="project-index" aria-hidden="true">04</span>
           <div class="project-entry-meta">
             <h3 class="project-title">swarm-cuda</h3>
             <span class="project-badge">Fork Extended &middot; GPU Systems Engineering</span>
@@ -567,10 +633,10 @@
         </div>
       </article>
 
-      <!-- 04 — Probity -->
-      <article class="project-entry project-collapsible is-collapsed reveal" aria-label="Probity">
+      <!-- 05 — Probity -->
+      <article class="project-entry reveal" aria-label="Probity">
         <div class="project-entry-header">
-          <span class="project-index" aria-hidden="true">04</span>
+          <span class="project-index" aria-hidden="true">05</span>
           <div class="project-entry-meta">
             <h3 class="project-title">Probity</h3>
             <span class="project-badge">AI Agent Team &middot; WCC Launchpad Hackathon</span>
@@ -622,10 +688,10 @@
         </div>
       </article>
 
-      <!-- 05 — Tiny Us -->
+      <!-- 06 — Tiny Us -->
       <article class="project-entry project-collapsible is-collapsed reveal" aria-label="Tiny Us">
         <div class="project-entry-header">
-          <span class="project-index" aria-hidden="true">05</span>
+          <span class="project-index" aria-hidden="true">06</span>
           <div class="project-entry-meta">
             <h3 class="project-title">Tiny Us</h3>
             <span class="project-badge">Mobile App &middot; Ambient Space &middot; Kotlin</span>
@@ -752,6 +818,104 @@
     </div>
   </section>
 
+  <!-- ═══════════════════════════ OPEN SOURCE ════════════════════════════ -->
+  <section id="open-source" class="reveal-divider" aria-label="Open Source and Recent Updates">
+    <div class="section-header reveal">
+      <span class="section-label">04 / Open Source</span>
+      <h2>
+        <span class="mask-wrap"><span class="mask-reveal">Open source &amp;</span></span><br>
+        <span class="mask-wrap"><span class="mask-reveal delay-1"><em>recent builds.</em></span></span>
+      </h2>
+    </div>
+
+    <ul class="timeline-list">
+      <li class="reveal">
+        <span class="tl-date">Dec 2026</span>
+        <div>
+          <h3>Recent Highlights</h3>
+          <p>
+            Shipped <strong>pqc-migration-skill v1.0.1</strong> on PyPI (47&#9733; / 47 forks) with
+            hardened secret redaction, 10&nbsp;MB CBOM lockfile support, and TLS probe notes.
+            Launched <strong>checkModels</strong> live with instant Analytics switching and Neon
+            pooled connection fixes, and shipped reading insights heatmap, streaks, and upcoming
+            release predictions in <strong>Dokuha</strong>.
+          </p>
+          <div class="timeline-links">
+            <a href="https://github.com/sujalmallick/pqc-migration-skill" target="_blank" rel="noopener noreferrer">pqc-migration-skill &nearr;</a>
+            <a href="https://checkmodels.vercel.app" target="_blank" rel="noopener noreferrer">checkModels Live &nearr;</a>
+            <a href="https://github.com/sujalmallick/Dokuha-To-read-all-the-way-through" target="_blank" rel="noopener noreferrer">Dokuha &nearr;</a>
+          </div>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-date">Dec 2026</span>
+        <div>
+          <h3>recharts/recharts &middot; Merged</h3>
+          <p>
+            PR <strong>#8925</strong>: <code>refactor(types):</code> removed unnecessary type
+            assertions from <code>combineCoordinateForDefaultIndex.spec.ts</code>.
+          </p>
+          <div class="timeline-links">
+            <a href="https://github.com/recharts/recharts/pull/8925" target="_blank" rel="noopener noreferrer">PR #8925 &nearr;</a>
+          </div>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-date">Dec 2026</span>
+        <div>
+          <h3>pandas-dev/pandas &middot; Open</h3>
+          <p>
+            PR <strong>#73393</strong>: <code>ENH:</code> expose
+            <code>DatetimeIndexResampler</code>, <code>PeriodIndexResampler</code>, and
+            <code>TimedeltaIndexResampler</code> in <code>pandas.api.typing</code>.
+          </p>
+          <div class="timeline-links">
+            <a href="https://github.com/pandas-dev/pandas/pull/73393" target="_blank" rel="noopener noreferrer">PR #73393 &nearr;</a>
+          </div>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-date">Dec 2026</span>
+        <div>
+          <h3>google/adk-js &middot; Open</h3>
+          <p>
+            PR <strong>#1768</strong>: <code>fix(bigquery_analytics):</code> keep
+            <code>WriterLifecycle</code> closed after shutdown.
+          </p>
+          <div class="timeline-links">
+            <a href="https://github.com/google/adk-js/pull/1768" target="_blank" rel="noopener noreferrer">PR #1768 &nearr;</a>
+          </div>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-date">Dec 2026</span>
+        <div>
+          <h3>detekt/detekt &middot; Open</h3>
+          <p>
+            PR <strong>#10053</strong>: Fix <code>ArrayPrimitive</code> crash on empty
+            <code>KtTypeReference</code> in context function types.
+          </p>
+          <div class="timeline-links">
+            <a href="https://github.com/detekt/detekt/pull/10053" target="_blank" rel="noopener noreferrer">PR #10053 &nearr;</a>
+          </div>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-date">Oct 2026</span>
+        <div>
+          <h3>manojmallick/sigmap &middot; Merged</h3>
+          <p>
+            PR <strong>#850</strong>: <code>feat(extractors):</code> added PowerShell Tier 2
+            extractor for symbol mapping (<code>#840</code>).
+          </p>
+          <div class="timeline-links">
+            <a href="https://github.com/manojmallick/sigmap/pull/850" target="_blank" rel="noopener noreferrer">PR #850 &nearr;</a>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </section>
+
   <!-- ═══════════════════════════ HACKATHONS ═════════════════════════════ -->
   <section id="hackathons" class="reveal-divider" aria-label="Hackathons">
 
@@ -765,7 +929,7 @@
     </div>
 
     <div class="section-header reveal">
-      <span class="section-label">04 / Hackathons</span>
+      <span class="section-label">05 / Hackathons</span>
       <h2>
         <span class="mask-wrap"><span class="mask-reveal">High-intensity sprints &amp;</span></span><br>
         <span class="mask-wrap"><span class="mask-reveal delay-1"><em>hackathon builds.</em></span></span>
@@ -819,7 +983,7 @@
   <!-- ═══════════════════════════ CERTIFICATES ══════════════════════════ -->
   <section id="certificates" class="reveal-divider" aria-label="Certificates">
     <div class="section-header reveal">
-      <span class="section-label">05 / Certificates</span>
+      <span class="section-label">06 / Certificates</span>
       <h2>
         <span class="mask-wrap"><span class="mask-reveal">Validated skills &amp;</span></span><br>
         <span class="mask-wrap"><span class="mask-reveal delay-1"><em>certifications.</em></span></span>
@@ -928,7 +1092,7 @@
     </div>
 
     <div class="section-header reveal">
-      <span class="section-label">06 / Contact</span>
+      <span class="section-label">07 / Contact</span>
       <h2>
         <span class="mask-wrap"><span class="mask-reveal">Let's build something</span></span><br>
         <span class="mask-wrap"><span class="mask-reveal delay-1"><em>worth building.</em></span></span>
